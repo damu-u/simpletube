@@ -119,7 +119,7 @@ git clone https://github.com/damu-u/simpletube.git
 | 권한 | `storage`(설정 저장), `youtube.com` 접근(화면 정리와 재생 설정). 그 밖의 사이트, 탭, 기록, 쿠키 권한은 요청하지 않습니다. |
 | 분석·광고 | 없습니다. |
 
-전체 내용: [개인정보 처리방침](PRIVACY.md).
+전체 내용: [개인정보 처리방침](PRIVACY.md) (웹 주소: https://damu-u.github.io/simpletube/privacy).
 
 ## 다른 방식과의 비교
 

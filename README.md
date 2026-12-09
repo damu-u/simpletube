@@ -119,7 +119,7 @@ There are no external libraries and no build step; the files in `extension/` run
 | Permissions | `storage` (save settings) and access to `youtube.com` (page cleanup and playback settings). No other sites, tabs, history or cookies. |
 | Analytics & ads | None. |
 
-Full text: [Privacy policy](PRIVACY.md).
+Full text: [Privacy policy](PRIVACY.md) (also at https://damu-u.github.io/simpletube/privacy).
 
 ## Comparison
 

@@ -1,6 +1,6 @@
 # Privacy Policy · 개인정보 처리방침
 
-Last updated · 최종 수정: 2026-12-09
+Last updated · 최종 수정: 2026-12-10
 
 ## English
 
