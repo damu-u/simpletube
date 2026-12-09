@@ -1,0 +1,98 @@
+/* ===== 쇼츠 ===== */
+html.ytfx-blockShorts ytd-rich-shelf-renderer[is-shorts],
+html.ytfx-blockShorts ytd-rich-section-renderer:has(ytd-rich-shelf-renderer[is-shorts]),
+html.ytfx-blockShorts ytd-reel-shelf-renderer,
+html.ytfx-blockShorts ytd-guide-entry-renderer:has(a[href^="/shorts"]),
+html.ytfx-blockShorts ytd-guide-entry-renderer:has(a[title="Shorts"]),
+html.ytfx-blockShorts ytd-mini-guide-entry-renderer:has(a[title="Shorts"]),
+html.ytfx-blockShorts ytd-mini-guide-entry-renderer:has(a[href^="/shorts"]),
+html.ytfx-blockShorts ytd-mini-guide-entry-renderer[aria-label="Shorts"],
+html.ytfx-blockShorts yt-tab-shape[tab-title="Shorts"],
+html.ytfx-blockShorts tp-yt-paper-tab:has(> .tab-content[tab-title="Shorts"]),
+html.ytfx-blockShorts ytd-video-renderer:has(a[href^="/shorts/"]),
+html.ytfx-blockShorts ytd-grid-video-renderer:has(a[href^="/shorts/"]),
+html.ytfx-blockShorts ytd-compact-video-renderer:has(a[href^="/shorts/"]),
+html.ytfx-blockShorts ytd-rich-item-renderer:has(a[href^="/shorts/"]),
+html.ytfx-blockShorts yt-lockup-view-model:has(a[href^="/shorts/"]),
+html.ytfx-blockShorts ytm-shorts-lockup-view-model,
+html.ytfx-blockShorts ytm-shorts-lockup-view-model-v2,
+html.ytfx-blockShorts grid-shelf-view-model:has(a[href^="/shorts/"]),
+html.ytfx-blockShorts ytd-item-section-renderer:has(> #contents > ytd-reel-shelf-renderer:only-child),
+html.ytfx-blockShorts ytd-reel-video-renderer,
+html.ytfx-blockShorts ytd-shorts,
+html.ytfx-blockShorts [data-ytfx-shorts-chip] {
+  display: none !important;
+}
+
+/* ===== 피드 ===== */
+html.ytfx-hideMixes ytd-rich-item-renderer:has(a[href*="start_radio=1"]),
+html.ytfx-hideMixes yt-lockup-view-model:has(a[href*="start_radio=1"]),
+html.ytfx-hideMixes ytd-radio-renderer,
+html.ytfx-hideMixes ytd-compact-radio-renderer,
+
+html.ytfx-hidePosts :is(ytd-browse[page-subtype="home"], ytd-browse[page-subtype="subscriptions"], ytd-search)
+  :is(ytd-rich-section-renderer:has(ytd-post-renderer), ytd-rich-item-renderer:has(ytd-post-renderer), ytd-post-renderer, ytd-backstage-post-thread-renderer),
+
+html.ytfx-hideChips ytd-browse[page-subtype="home"] ytd-feed-filter-chip-bar-renderer,
+html.ytfx-hideChips ytd-watch-flexy #secondary yt-chip-cloud-renderer,
+html.ytfx-hideChips ytd-watch-flexy #secondary yt-related-chip-cloud-renderer,
+
+html.ytfx-hideShelves ytd-browse[page-subtype="home"] ytd-rich-section-renderer,
+html.ytfx-hideShelves ytd-search :is(ytd-shelf-renderer, ytd-horizontal-card-list-renderer, ytd-reel-shelf-renderer),
+
+[data-ytfx-kw] {
+  display: none !important;
+}
+
+/* ===== 시청 페이지 ===== */
+html.ytfx-hideComments ytd-watch-flexy #comments,
+html.ytfx-hideRelated ytd-watch-flexy #related,
+html.ytfx-hideEndCards .ytp-ce-element,
+html.ytfx-hideEndCards .html5-endscreen.videowall-endscreen,
+html.ytfx-hideInfoCards .ytp-cards-button,
+html.ytfx-hideInfoCards .ytp-cards-teaser,
+html.ytfx-hideWatermark .annotation.iv-branding,
+html.ytfx-hideWatermark .ytp-watermark,
+html.ytfx-hideJoin ytd-watch-metadata #sponsor-button,
+html.ytfx-hideJoin ytd-c4-tabbed-header-renderer #sponsor-button,
+
+html.ytfx-hideBtnShare ytd-watch-metadata #actions :is(yt-button-view-model, ytd-button-renderer):has(button:is([aria-label="공유"], [aria-label="Share"])),
+html.ytfx-hideBtnAsk ytd-watch-metadata #actions :is(yt-button-view-model, ytd-button-renderer):has(button:is([aria-label="질문하기"], [aria-label="Ask"])),
+html.ytfx-hideBtnSave ytd-watch-metadata #actions :is(yt-button-view-model, ytd-button-renderer):has(button:is([aria-label="재생목록에 저장"], [aria-label="Save to playlist"], [aria-label="저장"], [aria-label="Save"])),
+html.ytfx-hideBtnDownload ytd-watch-metadata #actions ytd-download-button-renderer,
+html.ytfx-hideBtnDownload ytd-watch-metadata #actions :is(yt-button-view-model, ytd-button-renderer):has(button:is([aria-label="오프라인 저장"], [aria-label="Download"])),
+html.ytfx-hideBtnClip ytd-watch-metadata #actions :is(yt-button-view-model, ytd-button-renderer):has(button:is([aria-label="클립"], [aria-label="Clip"])),
+html.ytfx-hideBtnThanks ytd-watch-metadata #actions :is(yt-button-view-model, ytd-button-renderer):has(button:is([aria-label="Thanks"], [aria-label="감사"])),
+html.ytfx-hideBtnRemix ytd-watch-metadata #actions :is(yt-button-view-model, ytd-button-renderer):has(button:is([aria-label="리믹스"], [aria-label="Remix"])),
+html.ytfx-hideBtnHype ytd-watch-metadata #actions :is(yt-button-view-model, ytd-button-renderer):has(button:is([aria-label="하이프"], [aria-label="Hype"])) {
+  display: none !important;
+}
+
+/* Return YouTube Dislike 숫자 */
+.ytfx-ryd {
+  margin-left: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+button.ytfx-ryd-btn {
+  width: auto !important;
+  padding: 0 14px 0 12px !important;
+}
+
+/* 제보 구간 (SponsorBlock) */
+.ytfx-sb-bar{position:absolute;left:0;right:0;bottom:0;height:100%;pointer-events:none;z-index:42}
+.ytfx-sb-bar>div{position:absolute;top:0;height:100%;opacity:.75}
+.ytfx-sb-toast{position:absolute;right:12px;bottom:72px;z-index:70;display:flex;align-items:center;gap:10px;
+  padding:8px 10px 8px 14px;border-radius:10px;background:rgba(20,20,24,.88);color:#fff;font:500 13px/1.2 Roboto,Arial,sans-serif;
+  opacity:0;transform:translateY(6px);transition:opacity .2s,transform .2s;pointer-events:none}
+.ytfx-sb-toast.show{opacity:1;transform:none;pointer-events:auto}
+.ytfx-sb-toast button{border:0;border-radius:7px;padding:6px 10px;background:#7c4dff;color:#fff;font:inherit;font-weight:600;cursor:pointer}
+
+/* … 메뉴로 옮겨진 버튼 (content.js가 data-ytfx-item 표시) */
+html.ytfx-hideBtnSave ytd-popup-container [data-ytfx-item="save"],
+html.ytfx-hideBtnDownload ytd-popup-container [data-ytfx-item="download"],
+html.ytfx-hideBtnThanks ytd-popup-container [data-ytfx-item="thanks"],
+html.ytfx-hideBtnClip ytd-popup-container [data-ytfx-item="clip"],
+html.ytfx-hideBtnRemix ytd-popup-container [data-ytfx-item="remix"],
+html.ytfx-hideBtnHype ytd-popup-container [data-ytfx-item="hype"] { display: none !important; }

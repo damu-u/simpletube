@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<div class="app">
+  <header class="top">
+    <div class="brand">
+      <div class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7.5l4.5 4.5L7 16.5" opacity=".55"/><path d="M12.5 7.5L17 12l-4.5 4.5"/></svg></div>
+      <div>
+        <div class="name">심플튜브</div>
+        <div class="ver" id="ver"></div>
+      </div>
+    </div>
+    <div class="status" id="status"><span class="dot"></span>적용 중</div>
+  </header>
+
+  <!-- 메인 카드: 쇼츠 + 배속 -->
+  <section class="hero">
+    <div class="hero-row">
+      <div class="hero-ic shorts"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M6 6l12 12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></div>
+      <div class="txt"><b>쇼츠 차단</b><small>목록·메뉴·탭 숨김, 쇼츠 주소는 홈으로</small></div>
+      <label class="sw"><input type="checkbox" data-k="blockShorts"><i></i></label>
+    </div>
+    <div class="sep"></div>
+    <div class="hero-row">
+      <div class="hero-ic speed"><svg viewBox="0 0 24 24"><path d="M12 13l4-4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M4.5 17a8.5 8.5 0 1 1 15 0" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></div>
+      <div class="txt"><b>기본 배속</b><small>모든 영상이 이 속도로 시작</small></div>
+      <label class="sw"><input type="checkbox" data-k="speedEnabled"><i></i></label>
+    </div>
+    <div class="speedbox" data-dep="speedEnabled">
+      <div class="dial">
+        <button class="step" id="minus" aria-label="느리게">−</button>
+        <div class="val" id="valBox" title="스크롤하면 0.05씩 조절"><span id="speedVal">1.5</span><em>×</em></div>
+        <button class="step" id="plus" aria-label="빠르게">+</button>
+      </div>
+      <div class="chips" id="presets"></div>
+    </div>
+  </section>
+
+  <nav class="tabs" id="tabs">
+    <button data-tab="play" class="on">재생</button>
+    <button data-tab="feed">피드</button>
+    <button data-tab="watch">시청 화면</button>
+    <button data-tab="link">링크·시작</button>
+  </nav>
+
+  <main>
+    <!-- 재생 -->
+    <section class="pane on" data-pane="play">
+      <div class="card">
+        <div class="row"><div class="txt"><b>바꾼 배속 기억</b><small>플레이어에서 바꾸면 그 값이 새 기본값</small></div><label class="sw"><input type="checkbox" data-k="rememberSpeed"><i></i></label></div>
+        <div class="row"><div class="txt"><b>기본 화질 고정</b><small>가능한 화질 중 가장 가까운 값</small></div><label class="sw"><input type="checkbox" data-k="qualityEnabled"><i></i></label></div>
+        <div class="row sub" data-dep="qualityEnabled">
+          <div class="seg" data-k-seg="quality">
+            <button data-v="best">최고</button><button data-v="hd2160">4K</button><button data-v="hd1440">1440</button><button data-v="hd1080">1080</button><button data-v="hd720">720</button><button data-v="large">480</button>
+          </div>
+        </div>
+        <div class="row"><div class="txt"><b>원본 오디오</b><small>자동 더빙 대신 원어로 재생</small></div><label class="sw"><input type="checkbox" data-k="forceOriginalAudio"><i></i></label></div>
+        <div class="row"><div class="txt"><b>자막 자동 켜짐 끄기</b></div><label class="sw"><input type="checkbox" data-k="disableAutoCaptions"><i></i></label></div>
+        <div class="row"><div class="txt"><b>끝나면 전체화면 종료</b></div><label class="sw"><input type="checkbox" data-k="exitFullscreenOnEnd"><i></i></label></div>
+      </div>
+      <div class="card">
+        <div class="row"><div class="txt"><b>SponsorBlock</b><small>사용자 제보로 영상 속 광고 구간 건너뛰기</small></div><label class="sw"><input type="checkbox" data-k="sbEnabled"><i></i></label></div>
+        <div class="row sub col" data-dep="sbEnabled">
+          <div class="pills cats" id="sbCats">
+            <button data-c="sponsor">유료 광고</button><button data-c="selfpromo">자체 홍보</button><button data-c="interaction">구독·좋아요 요청</button><button data-c="intro">인트로</button><button data-c="outro">엔딩</button><button data-c="preview">미리보기</button><button data-c="filler">잡담</button><button data-c="music_offtopic">음악 외 구간</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 피드 -->
+    <section class="pane" data-pane="feed">
+      <div class="card">
+        <div class="row"><div class="txt"><b>믹스 숨기기</b><small>자동 생성 재생목록</small></div><label class="sw"><input type="checkbox" data-k="hideMixes"><i></i></label></div>
+        <div class="row"><div class="txt"><b>커뮤니티 게시물 숨기기</b><small>홈·구독·검색</small></div><label class="sw"><input type="checkbox" data-k="hidePosts"><i></i></label></div>
+        <div class="row"><div class="txt"><b>주제 칩 바 숨기기</b><small>홈 상단, 시청 화면 추천 칩</small></div><label class="sw"><input type="checkbox" data-k="hideChips"><i></i></label></div>
+        <div class="row"><div class="txt"><b>가로 선반 숨기기</b><small>홈의 뉴스·인기 묶음, 검색 묶음</small></div><label class="sw"><input type="checkbox" data-k="hideShelves"><i></i></label></div>
+      </div>
+      <div class="card">
+        <div class="row"><div class="txt"><b>키워드로 숨기기</b><small>제목·채널명에 들어가면 숨김</small></div><label class="sw"><input type="checkbox" data-k="keywordFilter"><i></i></label></div>
+        <div class="row sub col" data-dep="keywordFilter">
+          <div class="tags" id="tags"><input id="tagInput" placeholder="키워드 입력 후 Enter"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 시청 화면 -->
+    <section class="pane" data-pane="watch">
+      <div class="card">
+        <div class="row"><div class="txt"><b>싫어요 수 보이기</b><small>Return YouTube Dislike 추정치</small></div><label class="sw"><input type="checkbox" data-k="ryd"><i></i></label></div>
+        <div class="row"><div class="txt"><b>댓글 숨기기</b></div><label class="sw"><input type="checkbox" data-k="hideComments"><i></i></label></div>
+        <div class="row"><div class="txt"><b>관련 동영상 숨기기</b></div><label class="sw"><input type="checkbox" data-k="hideRelated"><i></i></label></div>
+      </div>
+      <div class="label">플레이어 위에 뜨는 것</div>
+      <div class="pills">
+        <button data-p="hideEndCards">종료 화면 카드</button>
+        <button data-p="hideInfoCards">정보 카드 (i)</button>
+        <button data-p="hideWatermark">채널 워터마크</button>
+      </div>
+      <div class="label">숨길 버튼 <span>누르면 숨김</span></div>
+      <div class="pills">
+        <button data-p="hideBtnShare">공유</button>
+        <button data-p="hideBtnAsk">질문하기 (AI)</button>
+        <button data-p="hideBtnSave">저장</button>
+        <button data-p="hideBtnDownload">오프라인 저장</button>
+        <button data-p="hideBtnClip">클립</button>
+        <button data-p="hideBtnThanks">Thanks</button>
+        <button data-p="hideBtnRemix">리믹스</button>
+        <button data-p="hideBtnHype">하이프</button>
+        <button data-p="hideJoin">가입</button>
+      </div>
+    </section>
+
+    <!-- 링크·시작 -->
+    <section class="pane" data-pane="link">
+      <div class="card">
+        <div class="row"><div class="txt"><b>외부 링크 바로 열기</b><small>유튜브 경유 페이지 건너뛰기</small></div><label class="sw"><input type="checkbox" data-k="bypassRedirects"><i></i></label></div>
+        <div class="row"><div class="txt"><b>공유 링크 추적값 제거</b><small>복사한 링크에서 ?si= 삭제</small></div><label class="sw"><input type="checkbox" data-k="cleanShareLinks"><i></i></label></div>
+      </div>
+      <div class="label">시작 페이지 <span>새 탭에서 youtube.com을 열 때</span></div>
+      <div class="pills radio" data-k-radio="startPage">
+        <button data-v="">홈</button>
+        <button data-v="subscriptions">구독</button>
+        <button data-v="watchlater">나중에 볼 동영상</button>
+        <button data-v="history">시청 기록</button>
+        <button data-v="liked">좋아요</button>
+        <button data-v="playlists">재생목록</button>
+        <button data-v="you">내 페이지</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>변경 즉시 적용</span>
+    <button id="reset">기본값으로</button>
+  </footer>
+</div>
+<div class="toast" id="toast">저장됨</div>
+<script src="defaults.js"></script>
+<script src="popup.js"></script>
+</body></html>
