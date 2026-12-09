@@ -19,6 +19,7 @@
 ![Tracking](https://img.shields.io/badge/tracking-none-brightgreen)
 [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 ![Views](https://hits.sh/github.com/damu-u/simpletube.svg?label=views&color=4c8bf5)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-%ED%9B%84%EC%9B%90-ffdd00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/damuu)
 
 <img src="docs/media/ko/hero.gif" alt="같은 유튜브 검색 결과를 확장 프로그램을 끄고 켠 화면으로 번갈아 보여 줌. 켜면 Shorts 칩, Shorts 선반, 왼쪽 메뉴의 Shorts가 사라짐" width="800">
 
@@ -191,6 +192,13 @@ scripts/     빌드 스크립트
 4. 기능을 켜고 끄면서 숨겨졌다가 그대로 돌아오는지 확인합니다.
 
 플레이어를 다루는 기능은 [`main.js`](extension/main.js)에 넣고, 필요한 설정을 [`content.js`](extension/content.js)의 `syncMain()`에서 넘겨 주세요.
+
+## 후원
+
+심플튜브는 무료이고, 후원 여부와 관계없이 모든 기능을 그대로 쓸 수 있습니다. 쓰다가 도움이 됐고 유튜브가 바뀔 때마다 고치는 데 힘을 보태고 싶다면 아래에서 후원할 수 있습니다.
+
+- [Buy Me a Coffee](https://buymeacoffee.com/damuu)
+- [GitHub Sponsors](https://github.com/sponsors/damu-u)
 
 ## 라이선스
 

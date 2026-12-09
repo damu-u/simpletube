@@ -4,6 +4,9 @@ All notable changes are listed here, newest first. The format follows [Keep a Ch
 
 ## [Unreleased]
 
+### Added
+- “후원하기” (Support) link in the popup footer, opening the Buy Me a Coffee page. Sponsoring is optional and does not unlock anything.
+
 ## [2.3.0] - 2026-12-10
 
 ### Fixed

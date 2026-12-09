@@ -19,6 +19,7 @@
 ![Tracking](https://img.shields.io/badge/tracking-none-brightgreen)
 [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 ![Views](https://hits.sh/github.com/damu-u/simpletube.svg?label=views&color=4c8bf5)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-support-ffdd00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/damuu)
 
 <img src="docs/media/hero.gif" alt="The same YouTube search results shown with the extension off and on. When on, the Shorts chip, the Shorts shelf and the Shorts entry in the side menu disappear" width="800">
 
@@ -191,6 +192,13 @@ Issues and pull requests are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING
 4. Turn it on and off and check that the element hides and comes back.
 
 Player features go in [`main.js`](extension/main.js); pass the settings they need from `syncMain()` in [`content.js`](extension/content.js).
+
+## Support
+
+SimpleTube is free, and every feature stays free whether or not you sponsor. If it saves you time and you want to help keep it working as YouTube changes, you can sponsor it here:
+
+- [Buy Me a Coffee](https://buymeacoffee.com/damuu)
+- [GitHub Sponsors](https://github.com/sponsors/damu-u)
 
 ## License
 
