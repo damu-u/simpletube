@@ -43,10 +43,10 @@ There are more options, such as locking the quality or hiding comments, recommen
 
 <table>
 <tr>
-<td align="center" colspan="3"><img src="docs/media/sponsorblock.jpg" alt="Watch page right after a sponsor segment was skipped: a notice reading (in Korean) 'sponsor, self-promotion skipped' with an Undo button, and segments marked green and yellow on the progress bar" width="800"><br><b>SponsorBlock: skips the segment and shows Undo for 5 seconds</b></td>
+<td align="center" colspan="3"><img src="docs/media/sponsorblock.jpg" alt="Watch page of an animated cat video right after a self-promotion segment was skipped: a notice reading (in Korean) 'self-promotion, intro skipped' with an Undo button; related videos are hidden" width="800"><br><b>SponsorBlock: skips the segment and shows Undo for 5 seconds</b></td>
 </tr>
 <tr>
-<td align="center" colspan="3"><img src="docs/media/watch.png" alt="Watch page: the player settings show the audio track set to the English original and playback speed 1.5; a dislike count of 52K is shown next to the dislike button; the Ask button is hidden" width="800"><br><b>Original audio · 1.5× speed · dislike count</b></td>
+<td align="center" colspan="3"><img src="docs/media/watch.png" alt="Watch page of a cat video with a Korean auto-dub: the player settings show the audio track set to English (US) original and playback speed 1.5; a dislike count is shown next to the dislike button; related videos are hidden" width="800"><br><b>Original audio · 1.5× speed · dislike count</b></td>
 </tr>
 <tr>
 <td align="center" width="33%"><img src="docs/media/popup-light.jpg" alt="Settings popup, Playback tab: SponsorBlock switch and segment types (sponsor, self-promotion and interaction selected)" width="240"><br><b>Pick which segments to skip</b></td>

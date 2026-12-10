@@ -43,10 +43,10 @@
 
 <table>
 <tr>
-<td align="center" colspan="3"><img src="docs/media/sponsorblock.jpg" alt="시청 화면: 유료 광고 구간을 건너뛴 직후 플레이어 오른쪽 아래에 '유료 광고, 자체 홍보 건너뜀'과 되돌리기 버튼이 보이고, 진행 바에 구간이 초록·노랑으로 표시됨" width="800"><br><b>SponsorBlock: 광고 구간을 건너뛰고 5초 동안 되돌리기 버튼 표시</b></td>
+<td align="center" colspan="3"><img src="docs/media/sponsorblock.jpg" alt="고양이 애니메이션 영상 시청 화면: 자체 홍보 구간을 건너뛴 직후 플레이어 오른쪽 아래에 '자체 홍보, 인트로 건너뜀'과 되돌리기 버튼이 보이고, 관련 동영상은 숨겨져 있음" width="800"><br><b>SponsorBlock: 광고 구간을 건너뛰고 5초 동안 되돌리기 버튼 표시</b></td>
 </tr>
 <tr>
-<td align="center" colspan="3"><img src="docs/media/watch.png" alt="시청 화면: 플레이어 설정에 오디오 트랙 '영어 원본', 재생 속도 1.5가 보이고, 싫어요 버튼 옆에 5.2만이 표시되며 '질문하기' 버튼은 숨겨져 있음" width="800"><br><b>원본 오디오 · 1.5배속 · 싫어요 수</b></td>
+<td align="center" colspan="3"><img src="docs/media/watch.png" alt="한국어 자동 더빙이 있는 고양이 영상 시청 화면: 플레이어 설정에 오디오 트랙 '영어 (US) 원본', 재생 속도 1.5가 보이고, 싫어요 버튼 옆에 싫어요 수가 표시되며 관련 동영상은 숨겨져 있음" width="800"><br><b>원본 오디오 · 1.5배속 · 싫어요 수</b></td>
 </tr>
 <tr>
 <td align="center" width="33%"><img src="docs/media/popup-light.jpg" alt="설정 팝업의 재생 탭: SponsorBlock 스위치와 건너뛸 구간 종류(유료 광고, 자체 홍보, 구독·좋아요 요청 선택됨)" width="240"><br><b>건너뛸 구간 고르기</b></td>
