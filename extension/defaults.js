@@ -24,10 +24,10 @@ var YTFX_DEFAULTS = {
   hideBtnThanks: false,
   hideBtnRemix: false,
   hideBtnHype: false,
-  ryd: false,
+  ryd: true,
   // 재생
-  speedEnabled: true,
-  speed: 1.5,
+  speedEnabled: false,
+  speed: 1.25,
   rememberSpeed: false,
   qualityEnabled: false,
   quality: 'hd1080',
