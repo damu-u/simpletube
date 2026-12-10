@@ -34,7 +34,7 @@ There is no build step and no dependencies.
 
 - **Hide, don't remove.** Use CSS `display: none` through a class on `<html>`. Never delete YouTube's nodes; it breaks re-renders and other extensions.
 - **Off means untouched.** With an option off, the page must look exactly like stock YouTube.
-- **No new permissions or network calls** without discussing it in an issue first. Anything that sends data out must be opt-in and listed in `PRIVACY.md`.
+- **No new permissions or network calls** without discussing it in an issue first. Anything that sends data out must send only what the feature needs, have its own switch to turn it off, and be listed in `PRIVACY.md`.
 - **No remote code, no analytics, no dependencies.**
 - **Label-based selectors need both languages.** If you match an `aria-label`, include the English and Korean labels.
 

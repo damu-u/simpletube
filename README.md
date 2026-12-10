@@ -33,7 +33,7 @@
 
 ## About
 
-It does the settings you would otherwise change by hand on every video. When a video opens, the speed is already at 1.5× (or whatever you set), dubbed videos play in their original language, and Shorts are left out of the lists.
+It does the settings you would otherwise change by hand on every video. When a video opens, dubbed videos play in their original language, Shorts are left out of the lists, and the dislike count is back next to the like button. Turn on a default speed and every video starts at it.
 
 Sponsor reads and self-promotion inside videos are skipped using times submitted by [SponsorBlock](https://sponsor.ajay.app) users, the same data ReVanced uses.
 
@@ -62,7 +62,7 @@ Changes apply to open YouTube tabs right away, without a reload.
 | Area | Feature | Default |
 |---|---|---|
 | **Shorts** | Hide Shorts on Home, Subscriptions, Search, recommendations, channel tabs and menus; hide the “Shorts” search chip; send `/shorts/…` URLs to Home | On |
-| **Playback** | Default playback speed (0.25×–4×) | On, 1.5× |
+| **Playback** | Default playback speed (0.25×–4×) | Off (starts at 1.25× when turned on) |
 | | Original audio instead of auto-dubs | On |
 | | Remember the speed you pick in the player as the new default | Off |
 | | Lock video quality (best, 4K, 1440p, 1080p, 720p, 480p) | Off |
@@ -70,7 +70,7 @@ Changes apply to open YouTube tabs right away, without a reload.
 | | **SponsorBlock**: skip sponsor segments submitted by users ([sponsor.ajay.app](https://sponsor.ajay.app) data). Choose what to skip: sponsor, self-promotion, interaction reminders, intro, outro, preview, filler, non-music. An “Undo” button shows for 5 s after each skip; segments are marked on the progress bar | On (sponsor, self-promotion, interaction) |
 | **Feed** | Hide mixes, community posts, the topic chip bar, horizontal shelves | Off |
 | | Hide videos whose title or channel contains a keyword | Off |
-| **Watch page** | Show dislike count ([Return YouTube Dislike](https://returnyoutubedislike.com) estimate) | Off |
+| **Watch page** | Show dislike count ([Return YouTube Dislike](https://returnyoutubedislike.com) estimate) | On |
 | | Hide comments, related videos, end-screen cards, info cards, channel watermark | Off |
 | | Hide Share · Ask (AI) · Save · Download · Clip · Thanks · Remix · Hype · Join buttons | Off |
 | **Links & start** | Open description links directly, skipping YouTube's redirect page | On |
@@ -116,7 +116,7 @@ There are no external libraries and no build step; the files in `extension/` run
 | What | Details |
 |---|---|
 | Stored | Settings only, in `chrome.storage.sync`. They stay within your Chrome sync; the developer cannot see them. |
-| Sent out | With segment skipping on, opening a video asks `sponsor.ajay.app` for its segments. Instead of the video ID, only the first 5 characters of its SHA-256 hash are sent, so the server cannot tell which of the matching videos you are watching. With “Show dislike count” on, the video ID is sent to `returnyoutubedislikeapi.com`. |
+| Sent out | With segment skipping on, opening a video asks `sponsor.ajay.app` for its segments. Instead of the video ID, only the first 5 characters of its SHA-256 hash are sent, so the server cannot tell which of the matching videos you are watching. “Show dislike count” (on by default) sends the video ID to `returnyoutubedislikeapi.com`; turn it off and nothing goes there. |
 | Permissions | `storage` (save settings) and access to `youtube.com` (page cleanup and playback settings). No other sites, tabs, history or cookies. |
 | Analytics & ads | None. |
 
@@ -133,7 +133,7 @@ There are several ways to make YouTube behave the way you want. This compares ap
 | Force original audio | Yes | Rare | No | Write your own | No |
 | How you configure it | Switches in a popup | Each extension separately | Filter syntax | Edit code | Menus |
 | Extra requirements | None | Installing and maintaining several | uBlock | A userscript manager | None |
-| Data sent out | Segment lookup (5-char hash prefix), dislike count when on | Varies | Filter list updates | Varies per script | n/a |
+| Data sent out | Segment lookup (5-char hash prefix), dislike count (video ID); both can be turned off | Varies | Filter list updates | Varies per script | n/a |
 
 Filters and userscripts can do the same things, but you write them yourself and fix them when YouTube changes.
 
@@ -158,7 +158,7 @@ When YouTube changes its page structure, a CSS selector can stop matching. Pleas
 It does not block YouTube's ads; use uBlock Origin or AdGuard. It does skip sponsor segments inside videos (SponsorBlock data). SimpleTube only hides elements and never removes them, so it stays out of their way.
 
 ### Where does my watch history go?
-SimpleTube does not read or send your watch history. Segment skipping sends the first 5 characters of the video ID's hash to the SponsorBlock server, and with “Show dislike count” on, the ID of the video you are watching goes to the Return YouTube Dislike API.
+SimpleTube does not read or send your watch history. Segment skipping sends the first 5 characters of the video ID's hash to the SponsorBlock server, and “Show dislike count” (on by default) sends the ID of the video you are watching to the Return YouTube Dislike API. Turning either off stops that request.
 
 ### Does it work in other browsers?
 It is developed and tested on Chrome 111+. Chromium-based browsers such as Edge, Brave and Whale can load it the same way, but they have not been tested. Firefox and Safari are not supported.

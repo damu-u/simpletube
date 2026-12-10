@@ -4,6 +4,14 @@ All notable changes are listed here, newest first. The format follows [Keep a Ch
 
 ## [Unreleased]
 
+## [2.4.0] - 2026-12-10
+
+### Changed
+- New defaults aimed at a first-time user rather than the author's own setup:
+  - Default playback speed is now **off**. When turned on, it starts at 1.25× (was on at 1.5×).
+  - “Show dislike count” (Return YouTube Dislike estimate) is now **on**. It sends the ID of the video you are watching to `returnyoutubedislikeapi.com`; turn it off in the popup to stop that. Privacy policy updated.
+- Only settings you never changed follow the new defaults. Anything you set yourself stays as it was.
+
 ## [2.3.1] - 2026-12-10
 
 ### Added

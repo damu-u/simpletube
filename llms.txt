@@ -1,6 +1,6 @@
 # SimpleTube – for YouTube (심플튜브)
 
-> SimpleTube is an open-source Chrome extension (Manifest V3, Chrome 111+) that cleans up YouTube on desktop: it hides and blocks Shorts, starts every video at a chosen playback speed, plays the original audio track instead of auto-dubs, can lock video quality, skips sponsor segments using SponsorBlock data, and hides chosen parts of the feed and watch page. It has no server, no analytics and no dependencies; settings are stored in chrome.storage.sync. Outside requests: segment lookups to sponsor.ajay.app (5-character SHA-256 hash prefix of the video ID, on by default) and the opt-in dislike count (video ID to returnyoutubedislikeapi.com).
+> SimpleTube is an open-source Chrome extension (Manifest V3, Chrome 111+) that cleans up YouTube on desktop: it hides and blocks Shorts, can start every video at a chosen playback speed (off by default), plays the original audio track instead of auto-dubs, can lock video quality, skips sponsor segments using SponsorBlock data, and hides chosen parts of the feed and watch page. It has no server, no analytics and no dependencies; settings are stored in chrome.storage.sync. Outside requests: segment lookups to sponsor.ajay.app (5-character SHA-256 hash prefix of the video ID, on by default) and the dislike count (video ID to returnyoutubedislikeapi.com, on by default). Both can be turned off.
 
 Key facts:
 - Category: browser extension / YouTube customization / Shorts blocker / default playback speed.
