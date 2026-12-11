@@ -4,6 +4,14 @@ All notable changes are listed here, newest first. The format follows [Keep a Ch
 
 ## [Unreleased]
 
+## [2.5.0] - 2026-12-11
+
+### Added
+- Option to hide the “Get more from memberships” shelf (channel membership promotions) on Home. Off by default. It is matched by its link to `/channel_memberships`, so it works in any interface language.
+
+### Changed
+- README: install from the Chrome Web Store.
+
 ## [2.4.0] - 2026-12-10
 
 ### Changed

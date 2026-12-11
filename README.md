@@ -10,7 +10,8 @@
 
 **A Chrome extension that hides YouTube Shorts and plays every video at the speed you set.**
 
-<a href="https://github.com/damu-u/simpletube/releases/latest"><img src="https://img.shields.io/badge/Download-Chrome_111%2B-5b4ff0?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Download the latest release" height="44"></a>
+<a href="https://chromewebstore.google.com/detail/goehjhlmcanjeleebcjfaffmneahammn"><img src="https://img.shields.io/badge/Chrome_Web_Store-Install-5b4ff0?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Install from the Chrome Web Store" height="44"></a>
+<a href="https://github.com/damu-u/simpletube/releases/latest"><img src="https://img.shields.io/badge/Download-zip-555?style=for-the-badge&logo=github&logoColor=white" alt="Download the latest release" height="44"></a>
 
 ![Manifest](https://img.shields.io/badge/Manifest-V3-4285F4?logo=googlechrome&logoColor=white)
 [![Version](https://img.shields.io/github/v/release/damu-u/simpletube?label=version&color=7c4dff)](https://github.com/damu-u/simpletube/releases/latest)
@@ -68,7 +69,7 @@ Changes apply to open YouTube tabs right away, without a reload.
 | | Lock video quality (best, 4K, 1440p, 1080p, 720p, 480p) | Off |
 | | Turn off auto-captions · exit fullscreen when a video ends | Off |
 | | **SponsorBlock**: skip sponsor segments submitted by users ([sponsor.ajay.app](https://sponsor.ajay.app) data). Choose what to skip: sponsor, self-promotion, interaction reminders, intro, outro, preview, filler, non-music. An “Undo” button shows for 5 s after each skip; segments are marked on the progress bar | On (sponsor, self-promotion, interaction) |
-| **Feed** | Hide mixes, community posts, the topic chip bar, horizontal shelves | Off |
+| **Feed** | Hide mixes, community posts, the topic chip bar, horizontal shelves, the “Get more from memberships” shelf on Home | Off |
 | | Hide videos whose title or channel contains a keyword | Off |
 | **Watch page** | Show dislike count ([Return YouTube Dislike](https://returnyoutubedislike.com) estimate) | On |
 | | Hide comments, related videos, end-screen cards, info cards, channel watermark | Off |
@@ -81,7 +82,11 @@ Blocking YouTube's own ads (pre-rolls and so on) is left out; use uBlock Origin 
 
 ## Install
 
-**From a release (recommended)**
+**From the Chrome Web Store (recommended)**
+
+Install [SimpleTube – for YouTube](https://chromewebstore.google.com/detail/goehjhlmcanjeleebcjfaffmneahammn) and it updates automatically.
+
+**From a release**
 
 1. Download `simpletube-<version>.zip` from the [latest release](https://github.com/damu-u/simpletube/releases/latest) and unzip it.
 2. Open `chrome://extensions` and turn on **Developer mode** (top right).
@@ -96,7 +101,7 @@ git clone https://github.com/damu-u/simpletube.git
 
 Then pick the `simpletube/extension` folder in step 3. After editing the code, press reload (↻) on `chrome://extensions`.
 
-Requires Chrome 111 or newer. A Chrome Web Store listing is in progress.
+Requires Chrome 111 or newer. Also on the [Chrome Web Store](https://chromewebstore.google.com/detail/goehjhlmcanjeleebcjfaffmneahammn).
 
 ## How it works
 

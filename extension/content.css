@@ -40,6 +40,9 @@ html.ytfx-hideChips ytd-watch-flexy #secondary yt-related-chip-cloud-renderer,
 html.ytfx-hideShelves ytd-browse[page-subtype="home"] ytd-rich-section-renderer,
 html.ytfx-hideShelves ytd-search :is(ytd-shelf-renderer, ytd-horizontal-card-list-renderer, ytd-reel-shelf-renderer),
 
+/* 홈의 '멤버십으로 더 많은 혜택을 누리세요' 선반: 언어와 상관없이 /channel_memberships 링크로 구분 */
+html.ytfx-hideMemberships ytd-browse[page-subtype="home"] ytd-rich-section-renderer:has(ytd-brand-video-shelf-renderer a[href^="/channel_memberships"]),
+
 [data-ytfx-kw] {
   display: none !important;
 }

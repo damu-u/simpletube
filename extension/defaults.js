@@ -7,6 +7,7 @@ var YTFX_DEFAULTS = {
   hidePosts: false,
   hideChips: false,
   hideShelves: false,
+  hideMemberships: false,
   keywordFilter: false,
   keywords: '',
   // 시청 페이지

@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "__MSG_name__",
   "short_name": "__MSG_short__",
-  "version": "2.4.0",
+  "version": "2.5.0",
   "description": "__MSG_description__",
   "default_locale": "ko",
   "minimum_chrome_version": "111",

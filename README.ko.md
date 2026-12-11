@@ -10,7 +10,8 @@
 
 **유튜브에서 쇼츠를 숨기고, 모든 영상을 정해 둔 배속으로 재생하는 크롬 확장 프로그램입니다.**
 
-<a href="https://github.com/damu-u/simpletube/releases/latest"><img src="https://img.shields.io/badge/%EB%82%B4%EB%A0%A4%EB%B0%9B%EA%B8%B0-Chrome_111%2B-5b4ff0?style=for-the-badge&logo=googlechrome&logoColor=white" alt="최신 버전 내려받기" height="44"></a>
+<a href="https://chromewebstore.google.com/detail/goehjhlmcanjeleebcjfaffmneahammn"><img src="https://img.shields.io/badge/%ED%81%AC%EB%A1%AC_%EC%9B%B9_%EC%8A%A4%ED%86%A0%EC%96%B4-%EC%84%A4%EC%B9%98-5b4ff0?style=for-the-badge&logo=googlechrome&logoColor=white" alt="크롬 웹 스토어에서 설치" height="44"></a>
+<a href="https://github.com/damu-u/simpletube/releases/latest"><img src="https://img.shields.io/badge/%EB%82%B4%EB%A0%A4%EB%B0%9B%EA%B8%B0-zip-555?style=for-the-badge&logo=github&logoColor=white" alt="최신 버전 내려받기" height="44"></a>
 
 ![Manifest](https://img.shields.io/badge/Manifest-V3-4285F4?logo=googlechrome&logoColor=white)
 [![Version](https://img.shields.io/github/v/release/damu-u/simpletube?label=version&color=7c4dff)](https://github.com/damu-u/simpletube/releases/latest)
@@ -68,7 +69,7 @@
 | | 기본 화질 고정 (최고, 4K, 1440p, 1080p, 720p, 480p) | 끔 |
 | | 자막 자동 켜짐 끄기 · 영상이 끝나면 전체화면 종료 | 끔 |
 | | **SponsorBlock**: 사용자들이 제보한 영상 속 광고 구간 건너뛰기 ([sponsor.ajay.app](https://sponsor.ajay.app) 데이터). 건너뛸 종류 선택: 유료 광고, 자체 홍보, 구독·좋아요 요청, 인트로, 엔딩, 미리보기, 잡담, 음악 외 구간. 건너뛴 뒤 5초 동안 “되돌리기” 버튼, 진행 바에 구간 색 표시 | 켬 (유료 광고, 자체 홍보, 구독·좋아요 요청) |
-| **피드** | 믹스, 커뮤니티 게시물, 주제 칩 바, 가로 선반 숨기기 | 끔 |
+| **피드** | 믹스, 커뮤니티 게시물, 주제 칩 바, 가로 선반, 홈의 '멤버십으로 더 많은 혜택' 선반 숨기기 | 끔 |
 | | 제목·채널명 키워드로 영상 숨기기 | 끔 |
 | **시청 화면** | 싫어요 수 보이기 ([Return YouTube Dislike](https://returnyoutubedislike.com) 추정치) | 켬 |
 | | 댓글, 관련 동영상, 종료 화면 카드, 정보 카드, 채널 워터마크 숨기기 | 끔 |
@@ -81,7 +82,11 @@
 
 ## 설치
 
-**릴리스에서 (권장)**
+**크롬 웹 스토어에서 (권장)**
+
+[심플튜브 – for YouTube](https://chromewebstore.google.com/detail/goehjhlmcanjeleebcjfaffmneahammn)를 설치하면 업데이트도 자동으로 받습니다.
+
+**릴리스에서**
 
 1. [최신 릴리스](https://github.com/damu-u/simpletube/releases/latest)에서 `simpletube-<버전>.zip`을 내려받아 압축을 풉니다.
 2. 크롬 주소창에 `chrome://extensions`를 입력하고, 오른쪽 위 **개발자 모드**를 켭니다.
@@ -96,7 +101,7 @@ git clone https://github.com/damu-u/simpletube.git
 
 그리고 위 3번에서 `simpletube/extension` 폴더를 고릅니다. 코드를 고친 뒤에는 `chrome://extensions`에서 새로고침(↻)만 누르면 됩니다.
 
-필요 조건: 크롬 111 이상. 크롬 웹 스토어 등록은 준비 중입니다.
+필요 조건: 크롬 111 이상. [크롬 웹 스토어](https://chromewebstore.google.com/detail/goehjhlmcanjeleebcjfaffmneahammn)에도 있습니다.
 
 ## 동작 원리
 
