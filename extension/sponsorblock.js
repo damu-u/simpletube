@@ -1,10 +1,11 @@
 // SponsorBlock 구간 건너뛰기 (사용자 제보 데이터: https://sponsor.ajay.app, CC BY-NC-SA 4.0)
 (() => {
   const API = 'https://sponsor.ajay.app/api/skipSegments/';
+  const msg = (key, value) => chrome.i18n.getMessage(key, value);
   const LABEL = {
-    sponsor: '유료 광고', selfpromo: '자체 홍보', interaction: '구독·좋아요 요청',
-    intro: '인트로', outro: '엔딩', preview: '미리보기', filler: '잡담',
-    music_offtopic: '음악 외 구간'
+    sponsor: msg('sbSponsor'), selfpromo: msg('sbSelfPromo'), interaction: msg('sbInteraction'),
+    intro: msg('sbIntro'), outro: msg('sbOutro'), preview: msg('sbPreview'), filler: msg('sbFiller'),
+    music_offtopic: msg('sbNonMusic')
   };
   const COLOR = {
     sponsor: '#00d400', selfpromo: '#ffff00', interaction: '#cc00ff', intro: '#00ffff',
@@ -97,11 +98,12 @@
     if (!el) {
       el = document.createElement('div');
       el.className = 'ytfx-sb-toast';
-      el.innerHTML = '<span class="ytfx-sb-msg"></span><button type="button">되돌리기</button>';
+      el.innerHTML = '<span class="ytfx-sb-msg"></span><button type="button"></button>';
+      el.querySelector('button').textContent = msg('sbUndo');
       p.appendChild(el);
     }
     const names = [...new Set(hit.map((s) => LABEL[s.category] || s.category))].join(', ');
-    el.querySelector('.ytfx-sb-msg').textContent = names + ' 건너뜀';
+    el.querySelector('.ytfx-sb-msg').textContent = msg('sbSkipped', names);
     el.querySelector('button').onclick = (e) => {
       e.stopPropagation();
       hit.forEach((s) => ignored.add(s.UUID));

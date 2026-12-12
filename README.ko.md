@@ -10,6 +10,8 @@
 
 **유튜브에서 쇼츠를 숨기고, 모든 영상을 정해 둔 배속으로 재생하는 크롬 확장 프로그램입니다.**
 
+설정창과 SponsorBlock 알림은 Chrome 표시 언어가 한국어이면 한국어로, 그 외에는 영어로 표시됩니다.
+
 <a href="https://chromewebstore.google.com/detail/goehjhlmcanjeleebcjfaffmneahammn"><img src="https://img.shields.io/badge/%ED%81%AC%EB%A1%AC_%EC%9B%B9_%EC%8A%A4%ED%86%A0%EC%96%B4-%EC%84%A4%EC%B9%98-5b4ff0?style=for-the-badge&logo=googlechrome&logoColor=white" alt="크롬 웹 스토어에서 설치" height="44"></a>
 <a href="https://github.com/damu-u/simpletube/releases/latest"><img src="https://img.shields.io/badge/%EB%82%B4%EB%A0%A4%EB%B0%9B%EA%B8%B0-zip-555?style=for-the-badge&logo=github&logoColor=white" alt="최신 버전 내려받기" height="44"></a>
 

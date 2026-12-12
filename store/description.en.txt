@@ -1,0 +1,31 @@
+SimpleTube remembers how you like to watch YouTube. Hide Shorts, hear the original audio instead of an automatic dub, and see estimated dislike counts again. You can change each setting separately, and changes take effect in open YouTube tabs right away.
+
+Choose what you see
+• Hide Shorts on Home, in Subscriptions, search results, recommendations, channel tabs and the sidebar. Opening a Shorts link takes you to Home.
+• Hide mixes, community posts, topic filters, horizontal shelves and membership promotions. Filter videos by words in the title or channel name.
+• Hide comments, related videos, end screens, info cards, channel watermarks or individual buttons such as Share, Save, Thanks and Hype.
+
+Set up playback once
+• Start videos at your preferred speed, from 0.25× to 4×. You can also have SimpleTube remember speed changes you make in the player.
+• Choose a preferred quality, play the original audio track, stop captions from turning on automatically or exit full screen when a video ends.
+• Skip sponsor segments, self-promotion and requests to like or subscribe using community reports from SponsorBlock. Colored markers show the segments on the timeline. You have five seconds to undo a skip. Intros, outros and previews are optional.
+
+SimpleTube skips segments within videos. It does not block ads served by YouTube, such as pre-roll ads.
+
+Links and navigation
+• Open external links in descriptions without going through YouTube’s redirect page. Remove tracking parameters such as “si” from shared links.
+• Choose where to start when you open youtube.com in a new tab.
+
+What’s on by default
+Shorts blocking, original audio, SponsorBlock, estimated dislike counts and link cleanup are on. Other options are off. Default speed starts at 1.25× when you enable it.
+
+Privacy
+• SimpleTube saves your preferences in Chrome sync storage. It does not read your watch history or account details. No analytics or ads.
+• For SponsorBlock, SimpleTube sends only the first five characters of the video ID’s SHA-256 hash to sponsor.ajay.app, not the full ID.
+• To show estimated dislike counts, SimpleTube sends the current video ID to returnyoutubedislikeapi.com. Turn off “Show dislike count” to stop these requests. You can also turn off SponsorBlock independently.
+
+Privacy policy: https://damu-u.github.io/simpletube/privacy
+Source code (MIT): https://github.com/damu-u/simpletube
+Segment data: SponsorBlock (sponsor.ajay.app), CC BY-NC-SA 4.0
+
+YouTube is a trademark of Google LLC. SimpleTube is an independent project and is not affiliated with YouTube or Google.

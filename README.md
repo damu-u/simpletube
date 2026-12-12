@@ -10,6 +10,8 @@
 
 **A Chrome extension that hides YouTube Shorts and plays every video at the speed you set.**
 
+The popup and SponsorBlock notices follow Chrome’s interface language: Korean for Korean, English for all other languages.
+
 <a href="https://chromewebstore.google.com/detail/goehjhlmcanjeleebcjfaffmneahammn"><img src="https://img.shields.io/badge/Chrome_Web_Store-Install-5b4ff0?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Install from the Chrome Web Store" height="44"></a>
 <a href="https://github.com/damu-u/simpletube/releases/latest"><img src="https://img.shields.io/badge/Download-zip-555?style=for-the-badge&logo=github&logoColor=white" alt="Download the latest release" height="44"></a>
 

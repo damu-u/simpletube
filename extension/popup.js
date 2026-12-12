@@ -3,17 +3,28 @@ const $$ = (s) => document.querySelectorAll(s);
 const PRESETS = [1, 1.25, 1.5, 1.75, 2, 2.5, 3];
 let cfg = { ...YTFX_DEFAULTS };
 
+const msg = (key, value) => chrome.i18n.getMessage(key, value);
+document.documentElement.lang = msg('uiLanguage');
+$$('[data-i18n]').forEach((el) => { el.textContent = msg(el.dataset.i18n); });
+for (const attr of ['aria-label', 'title', 'placeholder']) {
+  const key = 'data-i18n-' + attr;
+  $$(`[${key}]`).forEach((el) => el.setAttribute(attr, msg(el.getAttribute(key))));
+}
+$$('input[data-k]').forEach((el) => {
+  const label = el.closest('.hero-row, .row').querySelector('.txt b');
+  el.setAttribute('aria-label', label.textContent);
+});
 $('#ver').textContent = 'v' + chrome.runtime.getManifest().version;
 
 let toastT;
-function toast(msg = '저장됨') {
+function toast(text = msg('saved')) {
   const t = $('#toast');
-  t.textContent = msg;
+  t.textContent = text;
   t.classList.add('show');
   clearTimeout(toastT);
   toastT = setTimeout(() => t.classList.remove('show'), 900);
 }
-function save(obj, msg) { chrome.storage.sync.set(obj); if (msg !== false) toast(msg); }
+function save(obj, text) { chrome.storage.sync.set(obj); if (text !== false) toast(text); }
 
 /* ---------- 화면 그리기 ---------- */
 function render() {
@@ -26,7 +37,7 @@ function render() {
   renderTags();
   $$('#sbCats button').forEach((b) => b.classList.toggle('on', (cfg.sbCategories || []).includes(b.dataset.c)));
   const active = Object.keys(YTFX_DEFAULTS).filter((k) => typeof YTFX_DEFAULTS[k] === 'boolean' && cfg[k]).length;
-  $('#status').lastChild.textContent = active + '개 기능 켜짐';
+  $('#status').lastChild.textContent = msg(active === 1 ? 'activeFeature' : 'activeFeatures', String(active));
 }
 function renderSpeed(v) {
   v = Math.round(v * 100) / 100;
@@ -46,7 +57,8 @@ function renderTags() {
     t.textContent = k;
     const x = document.createElement('button');
     x.textContent = '✕';
-    x.title = '삭제';
+    x.title = msg('removeKeyword');
+    x.setAttribute('aria-label', x.title);
     x.onclick = () => { const a = kwArr(); a.splice(i, 1); setKeywords(a); };
     t.appendChild(x);
     box.insertBefore(t, input);
@@ -85,7 +97,7 @@ $$('[data-k-seg] button, [data-k-radio] button').forEach((b) => b.addEventListen
 $$('[data-p]').forEach((b) => b.addEventListener('click', () => {
   const k = b.dataset.p;
   cfg[k] = !cfg[k];
-  save({ [k]: cfg[k] }, cfg[k] ? '숨김' : '다시 보임');
+  save({ [k]: cfg[k] }, msg(cfg[k] ? 'hidden' : 'shown'));
   render();
 }));
 
@@ -110,7 +122,7 @@ function setSpeed(v, quiet) {
   cfg.speed = v;
   renderSpeed(v);
   clearTimeout(speedT);
-  speedT = setTimeout(() => save({ speed: v }, quiet ? false : v + '× 저장됨'), quiet ? 250 : 0);
+  speedT = setTimeout(() => save({ speed: v }, quiet ? false : msg('speedSaved', String(v))), quiet ? 250 : 0);
 }
 $('#valBox').addEventListener('wheel', (e) => { e.preventDefault(); setSpeed(cfg.speed + (e.deltaY < 0 ? 0.05 : -0.05), true); }, { passive: false });
 $('#minus').onclick = () => setSpeed(cfg.speed - 0.25);
@@ -126,8 +138,8 @@ $$('#tabs button').forEach((b) => b.addEventListener('click', () => showTab(b.da
 showTab(localStorage.getItem('ytfxTab') || 'play');
 
 $('#reset').onclick = () => {
-  if (!confirm('모든 설정을 기본값으로 되돌릴까요?')) return;
-  chrome.storage.sync.clear(() => { cfg = { ...YTFX_DEFAULTS }; render(); toast('초기화됨'); });
+  if (!confirm(msg('resetConfirm'))) return;
+  chrome.storage.sync.clear(() => { cfg = { ...YTFX_DEFAULTS }; render(); toast(msg('resetDone')); });
 };
 
 /* 로드 + 다른 곳(플레이어에서 배속 기억 등)에서 바뀐 값 반영 */

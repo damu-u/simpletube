@@ -4,6 +4,12 @@ All notable changes are listed here, newest first. The format follows [Keep a Ch
 
 ## [Unreleased]
 
+## [2.5.1] - 2026-12-13
+
+### Changed
+- English is now the fallback for the extension name, summary, popup and SponsorBlock notices. Chrome users with a Korean interface still see Korean. No new permissions or changes to saved preferences.
+- Added English Chrome Web Store copy and four localized screenshots.
+
 ## [2.5.0] - 2026-12-11
 
 ### Added
